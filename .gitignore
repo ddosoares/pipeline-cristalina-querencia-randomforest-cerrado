@@ -216,3 +216,34 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Seguranca
+.env
+.env.local
+*.pem
+*.key
+
+# Dependencias (Exemplos comuns)
+node_modules/
+dist/
+build/
+.venv/
+__pycache__/
+
+# Sistema e editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
+
+# Ignorar arquivos de dados pesados e geográficos
+*.shp
+*.tif
+*.tiff
+*.geojson
+*.csv
+*.xlsx
+*.zip
+data/
+
